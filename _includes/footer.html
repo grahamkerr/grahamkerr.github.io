@@ -1,0 +1,19 @@
+				<!-- Footer -->
+					<section id="footer">
+						<div class="inner">
+{%- if page.contact_footer %}
+							<h2 class="major">Get in touch</h2>
+
+							<ul class="contact">
+								<li class="icon solid fa-home">
+									{{ site.contact.address | join: "<br />
+									" }}
+								</li>
+								<li class="icon solid fa-envelope">{{ site.contact.email_display }}</li>
+							</ul>
+{%- endif %}
+							<ul class="copyright">
+								<li><strong>{{ site.footer_credit }}</strong></li>
+							</ul>
+						</div>
+					</section>

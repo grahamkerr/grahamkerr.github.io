@@ -1,0 +1,27 @@
+# Site settings
+title: Graham S. Kerr
+description: Solar physicist and Royal Society University Research Fellow at the University of Glasgow.
+url: "https://grahamkerr.github.io"
+baseurl: ""
+
+# Contact details (shown in the footer on pages with `contact_footer: true`)
+contact:
+  address:
+    - School of Physics and Astronomy
+    - University of Glasgow
+    - Rm 614 Kelvin Building
+    - Glasgow, G12 7QQ
+    - UK
+  email_display: graham.kerr.2-at-glasgow.ac.uk
+
+footer_credit: "&copy; Background image credit E. Topp"
+
+# Files Jekyll should not publish
+exclude:
+  - README.txt
+  - LICENSE.txt
+  - Gemfile
+  - Gemfile.lock
+  - "*_backup.html"
+  - assets/sass
+  - vendor

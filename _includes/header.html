@@ -1,0 +1,20 @@
+				<!-- Header -->
+					<header id="header"{% if page.header_alt %} class="alt"{% endif %}>
+						<h1><a href="index.html">{{ site.title }}</a></h1>
+						<nav>
+							<a href="#menu">Menu</a>
+						</nav>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<div class="inner">
+							<h2>Menu</h2>
+							<ul class="links">
+{%- for item in site.data.navigation %}
+								<li><a href="{{ item.url }}">{{ item.title }}</a></li>
+{%- endfor %}
+							</ul>
+							<a href="#" class="close">Close</a>
+						</div>
+					</nav>
