@@ -1,11 +1,17 @@
 # Menu entries, in order. Add a line here to add a page to the menu on every page.
+# `cta: true` styles the entry as a highlighted button in the top bar.
 - title: Home
   url: index.html
-- title: Bio Sketch
-  url: about.html
 - title: Research
   url: research.html
+- title: Group
+  url: group.html
+- title: News
+  url: news.html
 - title: Publications
   url: publications.html
 - title: Presentations
   url: presentations.html
+- title: Join us
+  url: join.html
+  cta: true

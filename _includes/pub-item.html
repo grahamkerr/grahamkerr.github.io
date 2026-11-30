@@ -1,0 +1,10 @@
+{%- comment -%} One publication. Parameter: pub (an entry from _data/publications.yml). {%- endcomment -%}
+{%- assign lead = include.pub.authors | slice: 0, 2 -%}
+<li class="pub"{% if lead == "**" %} data-first="true"{% endif %}>
+	<span class="pub-title">{{ include.pub.title }}</span>
+	<span class="pub-authors">{{ include.pub.authors | markdownify | remove: "<p>" | remove: "</p>" | strip }} ({{ include.pub.year }})</span>
+	<span class="pub-venue">{{ include.pub.venue | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span>
+	{%- if include.pub.links %}
+	<span class="pub-links">{% for l in include.pub.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</span>
+	{%- endif %}
+</li>

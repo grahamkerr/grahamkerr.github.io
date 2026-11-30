@@ -1,0 +1,14 @@
+{%- comment -%} Expandable research themes. Parameter: open_first (true to open the first one). {%- endcomment -%}
+<div class="themes">
+{%- for t in site.data.research_themes %}
+	<details class="theme"{% if include.open_first and forloop.first %} open{% endif %}>
+		<summary><img src="{{ t.image | relative_url }}" alt="" />{{ t.title }}</summary>
+		<div class="theme-body">
+			<p>{{ t.summary }}</p>
+			{%- if t.papers %}
+			<p class="pub-links">{% for p in t.papers %}<a href="{{ p.url }}">{{ p.label }}</a>{% endfor %}</p>
+			{%- endif %}
+		</div>
+	</details>
+{%- endfor %}
+</div>

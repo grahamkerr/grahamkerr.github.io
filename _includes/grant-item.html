@@ -1,0 +1,8 @@
+{%- comment -%} One grant from _data/funding.yml. Parameters: grant, card (true = highlighted card) {%- endcomment -%}
+{%- assign g = include.grant -%}
+<{% if include.card %}article class="grant card"{% else %}li class="pub grant"{% endif %}>
+	<span class="grant-funder">{{ g.funder }} · {{ g.programme }}</span>
+	<span class="pub-title">{{ g.title }}</span>
+	<span class="pub-venue">{{ g.start }}–{{ g.end }}{% if g.note %} ({{ g.note }}){% endif %}
+		<span class="role{% if g.role == 'PI' %} lead{% endif %}">{{ g.role }}</span>{% if g.pi %} <span class="grant-pi">PI: {{ g.pi }}</span>{% endif %}</span>
+</{% if include.card %}article{% else %}li{% endif %}>

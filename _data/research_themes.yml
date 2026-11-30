@@ -1,0 +1,58 @@
+# Research themes — shown as expandable rows on the homepage and the Research page.
+# DRAFT text: edit freely. `image` is cropped to a small circle; `papers` are optional links.
+- title: Energy transport in flare ribbons
+  image: images/presspot2.jpg
+  summary: >-
+    Flare ribbons are the footprints of magnetic reconnection in the lower atmosphere. By tracking
+    the leading edges of ribbons with IRIS and Solar Orbiter, and comparing them against models, we
+    work out <em>how</em> flare energy arrives there (accelerated particles, thermal conduction, or
+    waves) and how that changes from place to place within a single flare.
+  papers:
+    - label: Nature Astronomy (2026)
+      url: https://doi.org/10.1038/s41550-025-02747-9
+    - label: Ribbon Fronts I (2023)
+      url: https://scixplorer.org/abs/2023ApJ...944..104P/abstract
+    - label: Ribbon Fronts II (2024)
+      url: https://scixplorer.org/abs/2024arXiv240502799K/abstract
+
+- title: Radiation hydrodynamic flare models
+  image: images/source.gif
+  summary: >-
+    We build and use field-aligned radiation hydrodynamic models (such as RADYN and FP) that follow
+    how the atmosphere responds when flare energy is dumped into it, including non-thermal particle
+    transport, suppressed conduction, and non-equilibrium radiation. We are now bridging these
+    models from MHD to kinetic scales.
+  papers:
+    - label: MHD-to-kinetic framework (2026)
+      url: https://scixplorer.org/abs/2026ApJ..1011..138A/abstract
+    - label: Turbulent conduction (2022)
+      url: https://scixplorer.org/abs/2022ApJ...931...60A/abstract
+    - label: Fokker-Planck transport (2020)
+      url: https://scixplorer.org/abs/2020ApJ...902...16A/abstract
+
+- title: Spectroscopic diagnostics &amp; model–data comparison
+  image: images/pubsspot2.jpg
+  summary: >-
+    Spectral lines such as Mg II, Si IV, He I 10830 and the hydrogen Lyman series carry the
+    signatures of flare heating. We synthesise them from models and confront them with
+    observations, to test the physics and to design better diagnostics for current and future
+    missions.
+  papers:
+    - label: Models vs IRIS, part 1 (2022)
+      url: https://scixplorer.org/abs/2022FrASS...960856K/abstract
+    - label: Models vs IRIS, part 2 (2023)
+      url: https://scixplorer.org/abs/2023FrASS...960862K/abstract
+    - label: Lyman lines &amp; protons (2023)
+      url: https://scixplorer.org/abs/2023ApJ...945..118K/abstract
+
+- title: Stellar flares &amp; the Sun–star connection
+  image: images/sun_031610.jpg
+  summary: >-
+    Other stars flare too, often far more powerfully than the Sun, with consequences for the
+    habitability of their planets. We apply solar flare models to stellar flares, and contribute
+    to mission concepts that would observe them.
+  papers:
+    - label: Stellar late-phase flares (2023)
+      url: https://scixplorer.org/abs/2023arXiv231019316Y/abstract
+    - label: ESCAPE mission (2026)
+      url: https://scixplorer.org/abs/2026arXiv260800683Y/abstract

@@ -1,0 +1,24 @@
+# ---------------------------------------------------------------------------
+# News items, NEWEST FIRST. The homepage shows the top 3; the News page shows all.
+#   date: shown as written (e.g. "Oct 2026")
+#   text: HTML is allowed, e.g. <a href="...">link</a> or <em>Journal</em>
+#   link: optional "read more" URL
+# ---------------------------------------------------------------------------
+
+- date: Oct 2026
+  text: Graham joins the UK Solar Physics Council.
+
+- date: 2026
+  text: >-
+    Paper in <em>Nature Astronomy</em>: <strong>Spatial variation of energy transport
+    mechanisms within solar flare ribbons</strong>.
+  link: https://doi.org/10.1038/s41550-025-02747-9
+
+- date: Jan 2026
+  text: >-
+    Graham starts a Royal Society University Research Fellowship at the University
+    of Glasgow — <em>New-Generation Solar Flare Models: a full accounting of energy
+    transport in solar and stellar flares</em> (2026–2033).
+
+- date: Dec 2025
+  text: Graham joins the Space Frontiers 2035 Heliophysics Thematic Panel (UKSA/STFC).

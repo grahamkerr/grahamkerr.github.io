@@ -1,0 +1,11 @@
+# Headings for each kind of member on the Group page (empty sections are hidden).
+- id: postdoc
+  heading: Postdoctoral researchers
+- id: phd
+  heading: PhD students
+- id: masters
+  heading: Masters students
+- id: undergrad
+  heading: Undergraduate students
+- id: visitor
+  heading: Visitors

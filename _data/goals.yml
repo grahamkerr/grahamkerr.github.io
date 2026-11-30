@@ -1,0 +1,11 @@
+# Group goals — shown on the homepage and the Group page.
+# DRAFT: update with the URF goals. icon = a Font Awesome 5 icon name.
+- icon: fas fa-sun
+  title: New-generation flare models
+  text: Simulations that track every major route by which flare energy travels, including accelerated electrons and protons, waves, and heat conduction.
+- icon: fas fa-binoculars
+  title: Models meet observations
+  text: Use high-resolution data from IRIS, DKIST, Solar Orbiter and, soon, MUSE to find where models succeed, and where they fail.
+- icon: fas fa-star
+  title: Sun-as-a-star
+  text: Carry what we learn from resolved solar flares over to stellar flares, and to the space environments of exoplanets.

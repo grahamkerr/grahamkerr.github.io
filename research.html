@@ -1,5 +1,6 @@
 ---
 layout: default
+description: "Graham S. Kerr's research into how energy, mass and radiation move through the Sun's atmosphere during solar flares."
 title: Research Overview
 ---
 				<!-- Wrapper -->
@@ -19,151 +20,37 @@ title: Research Overview
 								<p>Solar flares are dramatic energy release events in the Sun's atmosphere, which together with coronal mass ejections, comprise a fundamental component of space weather. I research the flow of mass, energy, and radiation through the solar atmosphere during flares and energetic events, with a particular focus on the complex plasma environment of the solar chromosphere. This is achieved via state-of-the-art computer simulations of the response of the Sun's atmosphere to flare energy injection, and the formation of radiation during these events. Observations from NASA spacecraft and ground based observatories can be used to determine how well these models capture the physical processes at play in flares. If our models fail to stand up to the scrutiny of those observations we know that we are missing ingredients (physics) which then must investigate.</p>
 
 									
-								<h3 class="major">Projects</h3>
-								<p>Below find some descriptions of projects on which I work, resources which I develop or use, and some general information about solar flares. <<< TO BE WRITTEN >>></p>
-
-									<section class="features">
-										<article>
-											<a href="#" class="image"><img src="images/pic04.jpg" alt="" /></a>
-											<h3 class="major">Sed feugiat lorem</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-										<article>
-											<a href="#" class="image"><img src="images/pic05.jpg" alt="" /></a>
-											<h3 class="major">Nisl placerat</h3>
-											<p>Lorem ipsum dolor sit amet, consectetur adipiscing vehicula id nulla dignissim dapibus ultrices.</p>
-											<a href="#" class="special">Learn more</a>
-										</article>
-									</section>
+								<h3 class="major">Research themes</h3>
+								<p>Click a theme to read more. <!-- Themes are edited in _data/research_themes.yml (shared with the homepage). --></p>
+								{% include research-themes.html open_first=true %}
 
 							</div>
 						</div>
 
 				</section>
 				
-				<section class="wrapper alt style4">
+				<section class="wrapper shade" id="funding">
 					<div class="inner">
-					<h3 class="major">Funding Acknowledgements</h3>
+						<h3 class="major">Funding</h3>
+						<p class="sub">My research has been supported by the Royal Society, NASA, and the US National Science Foundation (NSF).</p>
+{%- comment -%} Grants are listed in _data/funding.yml {%- endcomment %}
+{%- assign active = site.data.funding | where: "status", "active" %}
+{%- assign past = site.data.funding | where: "status", "past" %}
 
-					<strong>Active</strong>
-					<div class="table-wrapper">
-						<table>
-							<thead>
-								<tr>
-									<th><em>Source</em></th>
-									<th><em>Project Title</em></th>
-									<th><em>Period</em></th>
-									<th><em>Role</em></th>
+						<h4 class="funding-heading">Current</h4>
+						<div class="grant-cards">
+{%- for g in active %}
+							{% include grant-item.html grant=g card=true %}
+{%- endfor %}
+						</div>
 
-								</tr>
-							</thead>
-							<tbody>
-								<tr>
-									<td>The Royal Society</td>
-									<td>New-Generation Solar Flare Models: A full accounting of energy transport in solar and stellar flares</td>
-									<td>2026-2033</td>
-									<td>PI</td>
-								</tr>										
-							</tbody>
-	
-						</table>
-						
-						
-						<strong>Past</strong>
-					<div class="table-wrapper">
-						<table>
-							<thead>
-								<tr>
-									<th><em>Source</em></th>
-									<th><em>Project Title</em></th>
-									<th><em>Period</em></th>
-									<th><em>Role</em></th>
-
-								</tr>
-							</thead>
-							<tbody> 	
-								<tr>
-									<td>NASA Heliophysics Supporting Research</td>
-									<td>The Corrugated Flaring Chromosphere: Exploring the role of pre-flare atmospheres in flare ribbon sub-structure</td>
-									<td>2025-2028 (ended early when I left the USA)</td>
-									<td>PI</td>
-								</tr>
-								<tr>
-									<td>NSF AAG</td>
-									<td>Characterizing Energy Release and Flare Heating with High-Resolution Imaging and Spectral Observations and Modeling: Early DKIST Science</td>
-									<td>2024-2027 (ended early when I left the USA)</td>
-									<td>Co-PI</td>
-								</tr>
-								<tr>
-									<td>NASA Heliophysics Guest Investigator</td>
-									<td>The Solar Atmosphere's Response to Impulsive Energy Input</td>
-									<td>2024-2027</td>
-									<td>Co-I<br>(PI: Dr. Jeffrey Brosius)</td>
-								</tr>
-								<tr>
-									<td>NASA Heliophysics Supporting Research</td>
-									<td>Turbulence in the Active Sun</td>
-									<td>2023-2026</td>
-									<td>Co-I<br>(PI: Dr. Gordon Emslie)</td>
-								</tr>
-								<tr>
-									<td>NASA Heliophysics Theory, Modelling, and Simulations (HTMS)</td>
-									<td>Comprehensive Solar Eruption Models: Understanding Flare Arcades from the Global to Kinetic Scales</td>
-									<td>2023-2026</td>
-									<td>Co-I (PI: Dr. Joel Allred)</td>
-								</tr>
-								<tr>
-									<td>NASA Early Career Investigator Program (ECIP)</td>
-									<td>Corona to Photosphere: Exploring Solar Flare Energy Transport Throughout the Solar Atmosphere</td>
-									<td>2021-2025</td>
-									<td>PI</td>
-								</tr>	
-								<tr>
-									<td>NASA Heliophysics Supporting Research</td>
-									<td>Data-constrained Modelling of Hydrogen Line and Continuum Emission During Solar Flares</td>
-									<td>2020-2023</td>
-									<td>Co-I<br>(PI: Dr. Ryan Milligan)</td>
-								</tr>
-								<tr>
-									<td>NASA GSFC Heliophysics Innovation Fund</td>
-									<td>Turbulence and Time Scales in Solar Flares</td>
-									<td>2022-2023</td>
-									<td>Co-I<br>(PI: Dr. Joel Allred)</td>
-								</tr>	
-								<tr>
-									<td>NASA GSFC Heliophysics Innovation Fund</td>
-									<td>RADYN_Arcade: Building 3D Flare Arcades with RADYN Loop Models</td>
-									<td>2021-2022</td>
-									<td>Co-I<br>(PI: Dr. Joel Allred)</td>
-								</tr>	
-								<tr>
-									<td>NASA Heliophysics Supporting Research</td>
-									<td>Spectral Analysis and Modeling of the Flaring Lower Solar Atmosphere in Multiwavelengths</td>
-									<td>2020-2022</td>
-									<td>Co-I<br>(PI: Dr. Yan Xu)</td>
-								</tr>					
-								<tr>
-									<td>NASA GSFC Heliophysics Innovation Fund</td>
-									<td>Are Proton Beams Required to Explain White Light Flares?</td>
-									<td>2020-2021</td>
-									<td>Co-I<br>(PI: Dr. Joel Allred)</td>
-								</tr>
-								<tr>
-									<td>NASA GSFC Heliophysics Innovation Fund</td>
-									<td>Suppression of Thermal Conduction in Solar Flares</td>
-									<td>2019-2020</td>
-									<td>Co-I<br>(PI: Dr. Joel Allred)</td>
-								</tr>
-								<tr>
-									<td>NASA Postdoctoral Program (NPP) Fellowship</td>
-									<td>Understanding the Flaring Chromosphere</td>
-									<td>2017-2020</td>
-									<td>PI</td>
-								</tr>
-							</tbody>
-	
-						</table>
+						<details class="year-group">
+							<summary>Previous grants <span class="count">{{ past.size }}</span></summary>
+							<ul class="pub-list">
+{%- for g in past %}
+								{% include grant-item.html grant=g %}
+{%- endfor %}
+							</ul>
+						</details>
 					</div>
-					</div>			
 				</section>

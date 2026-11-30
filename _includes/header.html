@@ -1,20 +1,12 @@
-				<!-- Header -->
-					<header id="header"{% if page.header_alt %} class="alt"{% endif %}>
-						<h1><a href="index.html">{{ site.title }}</a></h1>
-						<nav>
-							<a href="#menu">Menu</a>
-						</nav>
-					</header>
-
-				<!-- Menu -->
-					<nav id="menu">
-						<div class="inner">
-							<h2>Menu</h2>
-							<ul class="links">
-{%- for item in site.data.navigation %}
-								<li><a href="{{ item.url }}">{{ item.title }}</a></li>
-{%- endfor %}
+				<!-- Top bar -->
+					<header id="topbar">
+						<a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+						<nav id="nav" aria-label="Main">
+							<ul class="nav-links">
+{%- for item in site.data.navigation %}{% unless item.url == "index.html" %}
+								<li><a href="{{ item.url | prepend: '/' | relative_url }}" class="{% if page.path == item.url %}active{% endif %}{% if item.cta %} cta{% endif %}">{{ item.title }}</a></li>
+{%- endunless %}{% endfor %}
 							</ul>
-							<a href="#" class="close">Close</a>
-						</div>
-					</nav>
+						</nav>
+						<button class="nav-toggle" aria-controls="nav" aria-expanded="false"><span class="fas fa-bars" aria-hidden="true"></span><span class="sr-only">Menu</span></button>
+					</header>

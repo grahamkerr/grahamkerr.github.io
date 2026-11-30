@@ -1,0 +1,8 @@
+{%- comment -%} One talk. Parameter: talk (an entry from _data/talks.yml). {%- endcomment -%}
+<li class="pub">
+	<span class="pub-title">{{ include.talk.title }}{% if include.talk.invited %} <span class="tag">Invited</span>{% endif %}</span>
+	<span class="pub-venue">{{ include.talk.event }}, {{ include.talk.date }}{% if include.talk.location %} ({{ include.talk.location }}){% endif %}</span>
+	{%- if include.talk.links %}
+	<span class="pub-links">{% for l in include.talk.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</span>
+	{%- endif %}
+</li>

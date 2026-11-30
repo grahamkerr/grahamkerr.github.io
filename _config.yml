@@ -1,6 +1,9 @@
 # Site settings
 title: Graham S. Kerr
-description: Solar physicist and Royal Society University Research Fellow at the University of Glasgow.
+tagline: Solar Flare Physics
+description: Solar physicist and Royal Society University Research Fellow at the University of Glasgow, studying how solar and stellar flares transport energy.
+author: Graham S. Kerr
+lang: en_GB
 url: "https://grahamkerr.github.io"
 baseurl: ""
 
@@ -13,8 +16,55 @@ contact:
     - Glasgow, G12 7QQ
     - UK
   email_display: graham.kerr.2-at-glasgow.ac.uk
+  # Used to build the "Email me" buttons (assembled by JavaScript so the address
+  # is not sitting in the page source for spam bots).
+  email_user: graham.kerr.2
+  email_domain: glasgow.ac.uk
+
+# Profile links: shown as icons in every page footer and on the Group page.
+# To add one, remove the leading "# " from its three lines and fill in the URL.
+# (icon names come from Font Awesome 5: https://fontawesome.com/v5/search?m=free)
+profiles:
+  - label: SciX library
+    url: https://scixplorer.org/public-libraries/VVev5NxIRiezSr4VNrj-8Q
+    icon: fas fa-book
+  - label: ORCID
+    url: https://orcid.org/0000-0001-5316-914X
+    icon: fas fa-id-badge
+  - label: University of Glasgow
+    url: https://www.gla.ac.uk/schools/physics/staff/grahamkerr/
+    icon: fas fa-university
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/graham-kerr-4ab7803a/
+    icon: fab fa-linkedin
+  # - label: GitHub
+  #   url: https://github.com/USERNAME
+  #   icon: fab fa-github
 
 footer_credit: "&copy; Background image credit E. Topp"
+
+# Plugins (both are built in to GitHub Pages)
+#   jekyll-seo-tag: page titles, descriptions and link-preview cards
+#   jekyll-sitemap: sitemap.xml + robots.txt for search engines
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# Link-preview image used for every page unless a page sets its own `image:`
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /images/social-card.jpg
+
+# Tells search engines which profiles belong to you (fill in alongside `profiles` above)
+social:
+  name: Graham S. Kerr
+  links:
+    - https://orcid.org/0000-0001-5316-914X
+    - https://www.gla.ac.uk/schools/physics/staff/grahamkerr/
+    - https://www.linkedin.com/in/graham-kerr-4ab7803a/
+    - https://scixplorer.org/public-libraries/VVev5NxIRiezSr4VNrj-8Q
 
 # Files Jekyll should not publish
 exclude:
@@ -25,3 +75,4 @@ exclude:
   - "*_backup.html"
   - assets/sass
   - vendor
+  - "Claude outputs"

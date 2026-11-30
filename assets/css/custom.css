@@ -1,0 +1,715 @@
+/*
+  custom.css — site-specific refresh layered on top of the Solid State template.
+  Loaded after main.css, so anything here wins. Delete the <link> in
+  _includes/head.html to go back to the original look.
+*/
+
+/* ---------- 1. Colour palette (same blues/slates, a few steps lighter) ---------- */
+:root {
+	--bg:        #3c4260;   /* page / plain sections   (was #2e3141) */
+	--bg-alt:    #464d6e;   /* subtle alternate        (was #353849) */
+	--blue:      #5a6bad;   /* main blue sections      (was #4c5c96) */
+	--blue-deep: #4b5a99;   /* secondary blue          (was #39477c) */
+	--header:    rgba(60, 66, 96, 0.95);
+	--line:      rgba(255, 255, 255, 0.18);
+	--muted:     rgba(255, 255, 255, 0.72);
+	--accent:    #f5b54a;   /* warm solar accent for hovers/buttons */
+}
+
+body,
+#banner,
+#wrapper > header,
+#footer {
+	background-color: var(--bg);
+}
+
+.wrapper                      { background-color: var(--bg); }
+.wrapper.style1,
+.wrapper.spotlight.style1     { background-color: var(--blue); }
+.wrapper.style2,
+.wrapper.spotlight.style2     { background-color: var(--bg-alt); }
+.wrapper.style4,
+.wrapper.spotlight.style4     { background-color: var(--blue-deep); }
+
+#header                       { background-color: var(--header); }
+#header.alt                   { background-color: transparent; }
+
+/* Sun photo behind the banner/page headers, with a tint so text stays readable */
+body {
+	background-image: linear-gradient(to top, rgba(60, 66, 96, 0.35), rgba(60, 66, 96, 0.35)), url("../../images/banner_sun.jpg");
+}
+
+#banner h2, #banner h3, #banner p,
+#wrapper > header h2, #wrapper > header p,
+#header.alt nav a {
+	text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
+}
+
+/* Footer: keep a hint of the sun but make the text easy to read */
+#footer {
+	background-image: linear-gradient(rgba(52, 57, 84, 0.9), rgba(52, 57, 84, 0.9)), url("../../images/banner_sun.jpg") !important;
+	background-size: cover !important;
+	background-position: center !important;
+}
+
+/* ---------- 2. Remove the diagonal stripe dividers ---------- */
+.wrapper:before,
+.wrapper:after,
+#footer:before,
+#footer:after {
+	display: none !important;
+}
+
+.wrapper {
+	margin: 0;
+}
+
+.wrapper .inner {
+	padding-top: 4em;
+	padding-bottom: 3em;
+}
+
+@media screen and (max-width: 736px) {
+	.wrapper .inner {
+		padding-top: 3em;
+		padding-bottom: 2em;
+	}
+}
+
+#wrapper > header {
+	margin-bottom: 0 !important;
+}
+
+/* subtle hairline between consecutive sections instead of the angled cut */
+#wrapper > .wrapper + .wrapper,
+#wrapper > section + section {
+	border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* ---------- 3. True circular images ---------- */
+.wrapper.spotlight .image {
+	aspect-ratio: 1 / 1;
+	flex: 0 0 18em;
+	width: 18em;
+	border-radius: 50%;
+	overflow: hidden;
+	border: 3px solid rgba(255, 255, 255, 0.25);
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+	margin-bottom: 0;
+}
+
+.wrapper.spotlight .image img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 50%;
+	display: block;
+}
+
+/* Text beside a spotlight image always reads left-to-right (template right-aligned every other one) */
+.wrapper.spotlight .inner,
+.wrapper.spotlight:nth-child(2n - 1) .inner {
+	text-align: left;
+}
+
+/* Never let an image push the page wider than the screen */
+.image img,
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+/* Non-circular feature images (e.g. the research animation): soft rounded corners */
+.wrapper:not(.spotlight) > .inner > .image img,
+.features article .image img {
+	border-radius: 10px;
+}
+
+@media screen and (max-width: 980px) {
+	.wrapper.spotlight .image,
+	.wrapper.spotlight:nth-child(2n - 1) .image {
+		flex: 0 0 auto;
+		width: 14em;
+		margin: 0 auto 2em auto !important;
+		align-self: center;
+	}
+}
+
+/* ---------- 4. Typography: calmer and easier to read ---------- */
+body, input, select, textarea {
+	font-weight: 400;
+}
+
+h1, h2, h3, h4, h5, h6 {
+	letter-spacing: 0.06em;
+}
+
+h1.major, h2.major, h3.major, h4.major, h5.major, h6.major {
+	border-bottom-color: var(--line);
+}
+
+p, li {
+	color: rgba(255, 255, 255, 0.92);
+}
+
+a {
+	border-bottom-color: rgba(255, 255, 255, 0.45);
+}
+
+a:hover {
+	color: var(--accent) !important;
+	border-bottom-color: transparent;
+}
+
+#wrapper > header p,
+#banner p {
+	letter-spacing: 0.06em;
+}
+
+/* ---------- 5. Visible navigation bar (desktop); Menu button on small screens ---------- */
+#header .nav-links {
+	display: inline-flex;
+	gap: 0.25em;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	vertical-align: top;
+}
+
+#header .nav-links li {
+	padding: 0;
+	margin: 0;
+	line-height: 3em;
+}
+
+#header .nav-links a {
+	color: var(--muted);
+	padding: 0 0.9em;
+	border-radius: 4px;
+}
+
+#header .nav-links a:hover,
+#header .nav-links a.active {
+	color: #ffffff !important;
+}
+
+#header .nav-links a.active {
+	box-shadow: inset 0 -2px 0 var(--accent);
+	border-radius: 0;
+}
+
+/* On desktop the links replace the Menu button */
+@media screen and (min-width: 981px) {
+	#header nav a[href="#menu"] {
+		display: none;
+	}
+}
+
+@media screen and (max-width: 980px) {
+	#header .nav-links {
+		display: none;
+	}
+}
+
+/* ---------- 6. Footer & tables ---------- */
+#footer .inner .copyright {
+	border-top-color: var(--line);
+}
+
+table tbody tr:nth-child(2n + 1) {
+	background-color: rgba(255, 255, 255, 0.04);
+}
+
+/* ---------- 7. Bio page: section headings above their lists (not squeezed beside them) ---------- */
+.row {
+	display: block;
+}
+
+.row > .logo {
+	display: inline-block;
+	font-size: 1.3em;
+	margin-right: 0.6em;
+	vertical-align: middle;
+}
+
+.row > h2 {
+	display: inline-block;
+	vertical-align: middle;
+	margin-bottom: 0.6em;
+}
+
+.row > h3 {
+	margin: 1em 0 0.5em 0;
+	color: var(--accent);
+	font-size: 0.85em;
+}
+
+.row > ul {
+	margin-top: 0.5em;
+}
+
+/* ---------- 8. Homepage: image beside text for Research / Presentations ---------- */
+@media screen and (min-width: 737px) {
+	.wrapper.split .inner {
+		display: flex;
+		align-items: center;
+		gap: 3em;
+	}
+
+	.wrapper.split .inner > .image {
+		flex: 0 0 20em;
+		margin: 0;
+	}
+
+	.wrapper.split .inner > .content {
+		flex: 1;
+	}
+}
+
+.wrapper.split .inner > .image img {
+	width: 100%;
+	display: block;
+}
+
+/* ---------- 9. Highlighted "Join us" entry in the top bar ---------- */
+#header .nav-links a.cta {
+	background: var(--accent);
+	color: #2b2f45 !important;
+	border-radius: 2em;
+	padding: 0 1.1em;
+	margin-left: 0.5em;
+	line-height: 2.2em;
+	display: inline-block;
+	text-shadow: none;
+}
+
+#header .nav-links a.cta:hover {
+	background: #ffd27f;
+	color: #2b2f45 !important;
+}
+
+#header .nav-links a.cta.active {
+	box-shadow: none;
+}
+
+/* Buttons: make the primary one use the solar accent */
+.button.primary,
+input[type="submit"].primary {
+	background-color: var(--accent) !important;
+	color: #2b2f45 !important;
+	box-shadow: none !important;
+}
+
+.button.primary:hover {
+	background-color: #ffd27f !important;
+	color: #2b2f45 !important;
+}
+
+/* ---------- 10. News list ---------- */
+.news-list {
+	list-style: none;
+	padding: 0;
+	margin: 0 0 2em 0;
+}
+
+.news-list li {
+	display: flex;
+	gap: 1.5em;
+	padding: 0.9em 0;
+	border-bottom: 1px solid var(--line);
+}
+
+.news-list li:last-child {
+	border-bottom: 0;
+}
+
+.news-date {
+	flex: 0 0 6.5em;
+	color: var(--accent);
+	font-weight: 600;
+	font-size: 0.9em;
+	padding-top: 0.1em;
+}
+
+.news-more {
+	font-size: 0.85em;
+	white-space: nowrap;
+}
+
+@media screen and (max-width: 736px) {
+	.news-list li {
+		flex-direction: column;
+		gap: 0.2em;
+	}
+}
+
+/* ---------- 11. Group page ---------- */
+.goal-grid,
+.opportunity-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(14em, 1fr));
+	gap: 1.5em;
+	margin: 2em 0 1em 0;
+}
+
+.goal,
+.opportunity {
+	background: rgba(255, 255, 255, 0.06);
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	border-radius: 10px;
+	padding: 1.5em;
+}
+
+.goal .icon {
+	color: var(--accent);
+	font-size: 1.5em;
+	display: block;
+	margin-bottom: 0.6em;
+}
+
+.goal h4,
+.opportunity h4 {
+	margin-bottom: 0.5em;
+}
+
+.opportunity h4 .icon {
+	color: var(--accent);
+	margin-right: 0.4em;
+}
+
+.goal p,
+.opportunity p {
+	margin: 0;
+	font-size: 0.92em;
+}
+
+.pi-profile {
+	display: flex;
+	gap: 2.5em;
+	align-items: center;
+	margin-bottom: 2.5em;
+}
+
+.pi-profile h4 {
+	font-size: 1.1em;
+	margin-bottom: 0.2em;
+}
+
+.person-photo {
+	width: 9em;
+	aspect-ratio: 1 / 1;
+	border-radius: 50%;
+	object-fit: cover;
+	display: block;
+	margin: 0 auto 1em auto;
+	border: 3px solid rgba(255, 255, 255, 0.25);
+}
+
+.person-photo.large {
+	flex: 0 0 13em;
+	width: 13em;
+	height: 13em;
+	margin: 0;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.person-photo.placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: rgba(255, 255, 255, 0.08);
+	border-style: dashed;
+	color: rgba(255, 255, 255, 0.45);
+}
+
+.person-photo.placeholder span {
+	font-size: 2.2em;
+}
+
+.person-title {
+	color: var(--muted);
+	font-size: 0.9em;
+	margin-bottom: 0.4em;
+}
+
+.person-research {
+	font-size: 0.85em;
+	margin-bottom: 0.4em;
+}
+
+.person-links {
+	font-size: 0.85em;
+}
+
+.people-heading {
+	margin: 2em 0 1em 0;
+	color: var(--accent);
+}
+
+.people-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(11em, 1fr));
+	gap: 2em 1.5em;
+	text-align: center;
+	margin-bottom: 1.5em;
+}
+
+.person h4 {
+	margin-bottom: 0.2em;
+	font-size: 0.95em;
+}
+
+a.join-card {
+	border-bottom: 0;
+	display: block;
+}
+
+a.join-card .person-photo.placeholder {
+	border-color: var(--accent);
+	color: var(--accent);
+}
+
+a.join-card:hover .person-photo.placeholder {
+	background: rgba(245, 181, 74, 0.15);
+}
+
+@media screen and (max-width: 736px) {
+	.pi-profile {
+		flex-direction: column;
+		text-align: center;
+	}
+}
+
+/* Join page: four opportunity cards sit as a 2 × 2 grid */
+.opportunity-grid {
+	grid-template-columns: repeat(auto-fit, minmax(20em, 1fr));
+}
+
+/* ---------- 12. Collapsible year groups (Publications, Presentations, Bio) ---------- */
+details.year-group,
+details.collapsible {
+	background: rgba(255, 255, 255, 0.05);
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	border-radius: 10px;
+	margin: 0 0 0.8em 0;
+	overflow: hidden;
+}
+
+details.year-group > summary,
+details.collapsible > summary {
+	cursor: pointer;
+	list-style: none;
+	display: flex;
+	align-items: center;
+	gap: 0.8em;
+	padding: 0.8em 1.2em;
+	font-family: Raleway, Helvetica, sans-serif;
+	font-weight: 700;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	font-size: 0.9em;
+}
+
+details.year-group > summary::-webkit-details-marker,
+details.collapsible > summary::-webkit-details-marker {
+	display: none;
+}
+
+details.year-group > summary::after,
+details.collapsible > summary::after {
+	content: "+";
+	margin-left: auto;
+	color: var(--accent);
+	font-size: 1.4em;
+	line-height: 1;
+	transition: transform 0.2s ease;
+}
+
+details[open].year-group > summary::after,
+details[open].collapsible > summary::after {
+	transform: rotate(45deg);
+}
+
+details.year-group > summary:hover,
+details.collapsible > summary:hover {
+	background: rgba(255, 255, 255, 0.05);
+}
+
+details.collapsible > ul {
+	padding: 0 1.2em 0.5em 2.4em;
+}
+
+.count {
+	font-family: "Source Sans Pro", Helvetica, sans-serif;
+	font-weight: 400;
+	text-transform: none;
+	letter-spacing: 0;
+	font-size: 0.8em;
+	color: var(--muted);
+	background: rgba(255, 255, 255, 0.1);
+	border-radius: 1em;
+	padding: 0.05em 0.7em;
+	vertical-align: middle;
+}
+
+h3.major .count {
+	margin-left: 0.4em;
+}
+
+.list-tools {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	align-items: center;
+	gap: 0.5em 1.5em;
+	margin: 0 0 1em 0;
+	font-size: 0.9em;
+}
+
+.list-tools .toggle {
+	cursor: pointer;
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5em;
+	margin: 0;
+	font-size: 1em;
+	letter-spacing: 0;
+	text-transform: none;
+	font-weight: 400;
+	color: var(--muted);
+}
+
+/* the template hides real checkboxes; this one is shown */
+.list-tools .toggle input[type="checkbox"] {
+	-webkit-appearance: checkbox;
+	appearance: auto;
+	opacity: 1;
+	position: static;
+	width: 1.1em;
+	height: 1.1em;
+	margin: 0;
+	accent-color: var(--accent);
+	float: none;
+	z-index: auto;
+}
+
+.expand-tools a {
+	font-size: 0.95em;
+}
+
+/* Individual publication / talk entries */
+ul.pub-list {
+	list-style: none;
+	padding: 0 1.2em 0.4em 1.2em;
+	margin: 0;
+}
+
+ul.pub-list > li.pub {
+	padding: 0.9em 0;
+	border-top: 1px solid rgba(255, 255, 255, 0.08);
+	padding-left: 0;
+}
+
+ul.pub-list > li.pub:first-child {
+	border-top: 0;
+}
+
+.pub > span {
+	display: block;
+}
+
+.pub-title {
+	font-weight: 600;
+	color: #fff;
+	line-height: 1.4;
+	margin-bottom: 0.2em;
+}
+
+.pub-authors,
+.pub-venue {
+	font-size: 0.88em;
+	color: var(--muted);
+	line-height: 1.5;
+}
+
+.pub-authors strong {
+	color: #fff;
+}
+
+.pub-links {
+	margin-top: 0.45em;
+}
+
+.pub-links a {
+	display: inline-block;
+	font-size: 0.75em;
+	font-weight: 600;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	border: 1px solid rgba(255, 255, 255, 0.3);
+	border-radius: 1em;
+	padding: 0 0.8em;
+	margin: 0 0.4em 0.2em 0;
+	line-height: 1.8;
+}
+
+.pub-links a:hover {
+	border-color: var(--accent);
+}
+
+.tag {
+	font-size: 0.7em;
+	font-weight: 700;
+	letter-spacing: 0.05em;
+	text-transform: uppercase;
+	color: #2b2f45;
+	background: var(--accent);
+	border-radius: 1em;
+	padding: 0.1em 0.6em;
+	margin-left: 0.4em;
+	vertical-align: middle;
+}
+
+/* Outreach list sits outside a box */
+.inner > ul.pub-list {
+	padding: 0;
+}
+
+/* ---------- 13. Profile icons (footer + Group page) ---------- */
+.social-links {
+	list-style: none;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.6em;
+	padding: 0;
+	margin: 1.5em 0 0 0;
+}
+
+.social-links li {
+	padding: 0;
+	margin: 0;
+}
+
+.social-links a {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5em;
+	border: 1px solid rgba(255, 255, 255, 0.3);
+	border-radius: 2em;
+	padding: 0.25em 0.9em;
+	font-size: 0.8em;
+	line-height: 1.6;
+}
+
+.social-links a:hover {
+	border-color: var(--accent);
+}
+
+#footer .social-links {
+	margin: 0 0 0 0;
+	width: 100%;
+}
+
+.pi-profile .social-links {
+	margin-top: 0.5em;
+}

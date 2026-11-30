@@ -1,0 +1,79 @@
+---
+layout: default
+description: "The solar flare physics group led by Graham S. Kerr at the University of Glasgow: our goals and our people."
+title: Group
+---
+				<!-- Wrapper -->
+					<section id="wrapper">
+						<header>
+							<div class="inner">
+								<h2>The Group</h2>
+								<p><strong>Solar flare physics at the University of Glasgow, funded by a Royal Society University Research Fellowship</strong></p>
+							</div>
+						</header>
+
+						<!-- Goals (edit in _data/goals.yml) -->
+						<section class="wrapper">
+							<div class="inner">
+								<h3 class="major">What we're working towards</h3>
+								<p>Solar flares are the most powerful explosions in the solar system. We want to understand how the energy they release is carried through the Sun's atmosphere, and what that tells us about flares on other stars.</p>
+								{% include goals.html %}
+							</div>
+						</section>
+
+						<!-- People -->
+						<section class="wrapper shade">
+							<div class="inner">
+								<h3 class="major">People</h3>
+{%- assign pis = site.data.people | where: "group", "pi" %}
+{%- for p in pis %}
+								<div class="pi-profile">
+									<img class="person-photo large" src="{{ p.photo }}" alt="Photo of {{ p.name }}" />
+									<div>
+										<h4>{{ p.name }}</h4>
+										<p class="person-title">{{ p.title }} · Group leader</p>
+										<p>{{ p.bio }}</p>
+										<p class="person-links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+										{% include social-links.html %}
+									</div>
+								</div>
+{%- endfor %}
+
+{%- for s in site.data.group_sections %}
+{%- assign members = site.data.people | where: "group", s.id %}
+{%- if members.size > 0 %}
+								<h4 class="people-heading">{{ s.heading }}</h4>
+								<div class="people-grid">
+{%- for person in members %}
+									{% include person-card.html person=person %}
+{%- endfor %}
+								</div>
+{%- endif %}
+{%- endfor %}
+
+								<div class="people-grid">
+									<a class="person join-card" href="join.html">
+										<div class="person-photo placeholder"><span class="fas fa-plus"></span></div>
+										<h4>This could be you</h4>
+										<p class="person-title">PhD, postdoc and student opportunities →</p>
+									</a>
+								</div>
+							</div>
+						</section>
+
+{%- assign alumni = site.data.people | where: "group", "alumni" %}
+{%- if alumni.size > 0 %}
+						<!-- Alumni -->
+						<section class="wrapper">
+							<div class="inner">
+								<h3 class="major">Alumni</h3>
+								<div class="people-grid">
+{%- for person in alumni %}
+									{% include person-card.html person=person %}
+{%- endfor %}
+								</div>
+							</div>
+						</section>
+{%- endif %}
+
+					</section>

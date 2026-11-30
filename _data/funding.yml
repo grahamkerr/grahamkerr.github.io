@@ -1,0 +1,132 @@
+# ---------------------------------------------------------------------------
+# Research funding — the "Funding" section of the Research page is built from this list.
+# Newest first. status: active | past
+#   funder:    short funder name (used for the "supported by" line)
+#   programme: the scheme / programme
+#   title:     project title
+#   start/end: years;  note: optional (e.g. ended early)
+#   role:      PI | Co-PI | Co-I;  pi: lead PI's name if you weren't PI
+# ---------------------------------------------------------------------------
+
+- funder: Royal Society
+  programme: University Research Fellowship
+  title: 'New-Generation Solar Flare Models: A full accounting of energy transport in solar and stellar flares'
+  start: 2026
+  end: 2033
+  role: PI
+  status: active
+
+- funder: NASA
+  programme: Heliophysics Supporting Research
+  title: 'The Corrugated Flaring Chromosphere: Exploring the role of pre-flare atmospheres in flare ribbon sub-structure'
+  start: 2025
+  end: 2028
+  note: ended early when I left the USA
+  role: PI
+  status: past
+
+- funder: NSF
+  programme: AAG
+  title: 'Characterizing Energy Release and Flare Heating with High-Resolution Imaging and Spectral Observations and Modeling: Early DKIST Science'
+  start: 2024
+  end: 2027
+  note: ended early when I left the USA
+  role: Co-PI
+  status: past
+
+- funder: NASA
+  programme: Heliophysics Guest Investigator
+  title: The Solar Atmosphere's Response to Impulsive Energy Input
+  start: 2024
+  end: 2027
+  role: Co-I
+  pi: Dr. Jeffrey Brosius
+  status: past
+
+- funder: NASA
+  programme: Heliophysics Supporting Research
+  title: Turbulence in the Active Sun
+  start: 2023
+  end: 2026
+  role: Co-I
+  pi: Dr. Gordon Emslie
+  status: past
+
+- funder: NASA
+  programme: Heliophysics Theory, Modelling, and Simulations (HTMS)
+  title: 'Comprehensive Solar Eruption Models: Understanding Flare Arcades from the Global to Kinetic Scales'
+  start: 2023
+  end: 2026
+  role: Co-I
+  pi: Dr. Joel Allred
+  status: past
+
+- funder: NASA
+  programme: Early Career Investigator Program (ECIP)
+  title: 'Corona to Photosphere: Exploring Solar Flare Energy Transport Throughout the Solar Atmosphere'
+  start: 2021
+  end: 2025
+  role: PI
+  status: past
+
+- funder: NASA
+  programme: Heliophysics Supporting Research
+  title: Data-constrained Modelling of Hydrogen Line and Continuum Emission During Solar Flares
+  start: 2020
+  end: 2023
+  role: Co-I
+  pi: Dr. Ryan Milligan
+  status: past
+
+- funder: NASA
+  programme: GSFC Heliophysics Innovation Fund
+  title: Turbulence and Time Scales in Solar Flares
+  start: 2022
+  end: 2023
+  role: Co-I
+  pi: Dr. Joel Allred
+  status: past
+
+- funder: NASA
+  programme: GSFC Heliophysics Innovation Fund
+  title: 'RADYN_Arcade: Building 3D Flare Arcades with RADYN Loop Models'
+  start: 2021
+  end: 2022
+  role: Co-I
+  pi: Dr. Joel Allred
+  status: past
+
+- funder: NASA
+  programme: Heliophysics Supporting Research
+  title: Spectral Analysis and Modeling of the Flaring Lower Solar Atmosphere in Multiwavelengths
+  start: 2020
+  end: 2022
+  role: Co-I
+  pi: Dr. Yan Xu
+  status: past
+
+- funder: NASA
+  programme: GSFC Heliophysics Innovation Fund
+  title: Are Proton Beams Required to Explain White Light Flares?
+  start: 2020
+  end: 2021
+  role: Co-I
+  pi: Dr. Joel Allred
+  status: past
+
+- funder: NASA
+  programme: GSFC Heliophysics Innovation Fund
+  title: Suppression of Thermal Conduction in Solar Flares
+  start: 2019
+  end: 2020
+  role: Co-I
+  pi: Dr. Joel Allred
+  status: past
+
+- funder: NASA
+  programme: Postdoctoral Program (NPP) Fellowship
+  title: Understanding the Flaring Chromosphere
+  start: 2017
+  end: 2020
+  role: PI
+  status: past

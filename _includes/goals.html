@@ -1,0 +1,9 @@
+<div class="goal-grid">
+{%- for g in site.data.goals %}
+	<article class="goal">
+		<span class="{{ g.icon }} goal-icon" aria-hidden="true"></span>
+		<h4>{{ g.title }}</h4>
+		<p>{{ g.text }}</p>
+	</article>
+{%- endfor %}
+</div>

@@ -1,0 +1,144 @@
+# ---------------------------------------------------------------------------
+# Talks — presentations.html is built from this list. Newest first; grouped by year.
+#
+#   title, event, date (shown as written), year (for grouping), location (optional)
+#   type:    leave out for conference/meeting talks; use "outreach" for public talks
+#   invited: true  -> adds an "Invited" tag
+#   hidden:  true  -> kept here but not shown on the site
+#   links:   {label, url} pairs, e.g. label: PDF
+# ---------------------------------------------------------------------------
+
+- title: Disentangling Solar Flare Energy Transport Mechanisms
+  event: MUSE Science Team Meeting
+  date: Oct 2025
+  year: 2025
+  location: Sunnyvale Ca, USA
+  links:
+  - label: pptx
+    url: https://docs.google.com/presentation/d/1hFY_0Rz_sJD2KZROlHlsEARSRH4Wgvdq/edit?usp=drive_link&ouid=113947102539986540677&rtpof=true&sd=true
+- title: Spatial Variation of Energy Transport in Solar Flares
+  event: SPHERE Workshop
+  date: August 2025
+  year: 2025
+  location: Berkeley Ca, USA
+  links:
+  - label: pptx
+    url: https://docs.google.com/presentation/d/1DQXHfk9V-bdtyiz1rkWEULOjcBS__f2e/edit?usp=sharing&ouid=113947102539986540677&rtpof=true&sd=true
+- title: Non-Thermal Energy Flux Density in Solar Flares
+  event: AAS 246 / Solar Physics Division Meeting
+  date: June 2025
+  year: 2025
+  location: Anchorage Ak, USA
+  links:
+  - label: PDF
+    url: presentations/AAS246_TRACE_GSKerr.pdf
+- title: 'Solar Orbiter''s Major Flare Campaign: First high-cadence flare results from SPICE'
+  event: University of St. Andrews Seminar
+  date: Nov 2024
+  year: 2024
+  location: St. Andrews, UK
+  links:
+  - label: PDF
+    url: presentations/2024_11Nov_GSKerr_StA_Seminar.pdf
+- title: Solar Flare Ribbon Fronts as a Window on Flare Energetics
+  event: NASA GSFC STAMP Meeting
+  date: June 2024
+  year: 2024
+  links:
+  - label: PDF
+    url: presentations/GSKerr_RibbonFronts_STAMP.pdf
+- title: 'Lyman Line Decrements During Solar Flares: A model-data comparison between RHD simulations and Solar Orbiter/SPICE'
+  event: SPICE Consortium Team Meeting
+  date: June 2024
+  year: 2024
+  location: Virtual
+  hidden: true
+  links:
+  - label: PDF
+    url: presentations/GKerr_LymanDecrementSpice.pdf
+- title: Flare Models and the Observations that Drive Them
+  event: AGU Fall Meeting
+  date: Dec 2023
+  year: 2023
+  location: San Francisco Ca, USA
+  links:
+  - label: PDF
+    url: presentations/GKerr_ModelsForObservers_AGU_Dec2023.pdf
+  invited: true
+- title: 'The Optically Thin Flaring Chromosphere: Nonthermal Line Widths in a Chromospheric Condensation During a Major Solar Flare'
+  event: AAS Solar Physics Division
+  date: Aug 2023
+  year: 2023
+  location: Minneapolis Mn, USA
+  links:
+  - label: PDF
+    url: presentations/GKerr_OptThinChromosphere_SPD.pdf
+- title: Prospects of Detecting Nonthermal Protons During Solar Flares with SPICE
+  event: SPICE Consortium Meeting
+  date: April 2023
+  year: 2023
+  location: Paris; virtual
+  links:
+  - label: PDF
+    url: presentations/GSKerr_SPICEConsortium.pdf
+- title: 'Interrogating Solar Flare Loops Models with Observations: Recent Successes, Current Problems, and Future Directions'
+  event: RoCMI Workshop
+  date: March 2023
+  year: 2023
+  location: Svalbard
+  links:
+  - label: PDF
+    url: presentations/GrahamKerr_ROCMI_Feb2023.pdf
+  invited: true
+- title: 'Solar Flare Ribbon Fronts: The Chromosphere''s Window on Magnetic Reconnection'
+  event: Triennial Earth Sun Summit
+  date: Aug 2022
+  year: 2022
+  location: Bellevue Wa, USA
+  links:
+  - label: PDF
+    url: presentations/GSKerr_TESS2022_RibbonFronts.pdf
+- title: 'Suprathermal Protons and Lyman Line Emission in Solar Flares: Revisiting the Orrall-Zirker Effect'
+  event: AGU Fall Meeting
+  date: Dec 2021
+  year: 2021
+  location: New Orleans La, USA
+  links:
+  - label: PDF
+    url: presentations/GSKerr_OZEffect_AGU2021.pdf
+- title: 'White Light Solar Flares: Constraining Flare Energy Transport Models with the Optical & NUV Continuum'
+  event: Hinode-14/IRIS-11 Science Meeting
+  date: Oct 2021
+  year: 2021
+  location: Virtual/Washington D.C., USA
+  links:
+  - label: PDF
+    url: presentations/GSKerr_Hinode2021.pdf
+- title: 'Negative Flare Ribbons & Nonthermal Particles: Enhanced Absorption of He I 10830A'
+  event: Solar Physics Division Meeting
+  date: June 2021
+  year: 2021
+  location: Virtual
+  links:
+  - label: PDF
+    url: presentations/GrahamKerr_SPD_June2021.pdf
+- title: The Time Heliophysicists Helped Avoid WWIII
+  event: AirSpace on Tap, National Air and Space Museum
+  date: July 2025
+  year: 2025
+  location: Washington D.C., USA
+  type: outreach
+  links:
+  - label: pptx
+    url: https://docs.google.com/presentation/d/1qGo2x2CQD2Yj76VOMsQ2HajjnJqTrRa0/edit?usp=sharing&ouid=113947102539986540677&rtpof=true&sd=true
+- title: The Sun's Dynamic Atmosphere
+  event: Astronomy on Tap DC, DC9 Nightclub
+  date: March 2024
+  year: 2024
+  location: Washington D.C., USA
+  type: outreach
+  links:
+  - label: Keynote
+    url: https://drive.google.com/file/d/1pLAMO54s2dqusBOhxZoIrB19TfPI8aer/view?usp=sharing
+  - label: PDF, no movies
+    url: presentations/GKerr_SunsDynamicAtmosphere_AstroOnTap.pdf

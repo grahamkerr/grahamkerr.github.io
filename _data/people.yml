@@ -1,0 +1,45 @@
+# ---------------------------------------------------------------------------
+# Group members — the Group page is built from this list.
+#
+# group:  pi | postdoc | phd | masters | undergrad | visitor | alumni
+# photo:  put a square-ish photo in images/people/ (it is cropped to a circle)
+#         leave it out to show a placeholder silhouette
+# Order within each group is the order shown on the page.
+# ---------------------------------------------------------------------------
+
+- name: Dr Graham S. Kerr
+  group: pi
+  title: Royal Society University Research Fellow
+  photo: images/profpic.jpg
+  bio: >-
+    I lead the group's work on solar flares: building radiation hydrodynamic
+    models of how flares transport energy through the Sun's atmosphere, and
+    testing them against observations from NASA, ESA and ground-based
+    observatories. Before returning to Glasgow in 2026 I spent nine years at
+    NASA's Goddard Space Flight Center.
+  links:
+    - label: Full bio
+      url: about.html
+    - label: CV
+      url: GrahamSKerrCV_Full.pdf
+
+# --- Example entries: copy one, remove the leading "# ", and edit ----------
+#
+# - name: Dr Jane Doe
+#   group: postdoc
+#   title: Postdoctoral Research Associate (2026–)
+#   photo: images/people/jane-doe.jpg
+#   research: Multi-dimensional flare models and non-thermal particles
+#   links:
+#     - label: ORCID
+#       url: https://orcid.org/0000-0000-0000-0000
+#
+# - name: Alex Smith
+#   group: phd
+#   title: PhD student (2026–)
+#   research: Chromospheric spectroscopy with DKIST
+#
+# - name: Dr Former Member
+#   group: alumni
+#   title: PhD 2026–2030
+#   now: Postdoc at Somewhere University
