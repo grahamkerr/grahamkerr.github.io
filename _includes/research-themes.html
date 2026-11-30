@@ -2,7 +2,7 @@
 <div class="themes">
 {%- for t in site.data.research_themes %}
 	<details class="theme"{% if include.open_first and forloop.first %} open{% endif %}>
-		<summary><img src="{{ t.image | relative_url }}" alt="" />{{ t.title }}</summary>
+		<summary>{% if t.image %}<img src="{{ t.image | relative_url }}" alt="" />{% else %}<span class="theme-icon {{ t.icon | default: 'fas fa-sun' }}" aria-hidden="true"></span>{% endif %}{{ t.title }}</summary>
 		<div class="theme-body">
 			<p>{{ t.summary }}</p>
 			{%- if t.papers %}

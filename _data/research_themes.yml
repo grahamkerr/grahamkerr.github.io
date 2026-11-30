@@ -1,10 +1,12 @@
 # Research themes — shown as expandable rows on the homepage and the Research page.
-# DRAFT text: edit freely. `image` is cropped to a small circle; `papers` are optional links.
+# DRAFT text: edit freely. `image` is cropped to a small circle (or use `icon:` with a Font Awesome
+# icon name if there is no picture yet); `papers` are optional links. Order here = order shown.
 - title: Energy transport in flare ribbons
   image: images/presspot2.jpg
   summary: >-
     Flare ribbons are the footprints of magnetic reconnection in the lower atmosphere. By tracking
-    the leading edges of ribbons with IRIS and Solar Orbiter, and comparing them against models, we
+    the properties of ribbons, particularly the fine-structure within them, with IRIS and Solar
+    Orbiter, and comparing them against models, we
     work out <em>how</em> flare energy arrives there (accelerated particles, thermal conduction, or
     waves) and how that changes from place to place within a single flare.
   papers:
@@ -14,6 +16,17 @@
       url: https://scixplorer.org/abs/2023ApJ...944..104P/abstract
     - label: Ribbon Fronts II (2024)
       url: https://scixplorer.org/abs/2024arXiv240502799K/abstract
+
+- title: The impact of the pre-flare atmosphere
+  icon: fas fa-layer-group      # shown instead of a picture until an image is added
+  summary: >-
+    Flare ribbons show substantial fine structure, with the intensities and other properties of
+    spectral lines and continua varying on scales smaller than 1″. Explaining this through
+    small-scale differences in energy transport has been fruitful, but the atmosphere that the
+    energy flows into is itself inhomogeneous, and its role has been little explored. We combine
+    high-resolution observations from IRIS, Solar Orbiter and DKIST with RADYN, RH and STiC
+    modelling to find out how the pre-flare atmosphere shapes the variations seen along flare
+    ribbons, and to make predictions for NASA's MUSE mission (launching 2027).
 
 - title: Radiation hydrodynamic flare models
   image: images/source.gif

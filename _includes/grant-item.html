@@ -4,5 +4,5 @@
 	<span class="grant-funder">{{ g.funder }} · {{ g.programme }}</span>
 	<span class="pub-title">{{ g.title }}</span>
 	<span class="pub-venue">{{ g.start }}–{{ g.end }}{% if g.note %} ({{ g.note }}){% endif %}
-		<span class="role{% if g.role == 'PI' %} lead{% endif %}">{{ g.role }}</span>{% if g.pi %} <span class="grant-pi">PI: {{ g.pi }}</span>{% endif %}</span>
+		<span class="role{% if g.role == 'PI' or g.role == 'Co-PI' %} lead{% endif %}">{{ g.role }}</span>{% if g.pi %} <span class="grant-pi">PI: {{ g.pi }}</span>{% endif %}</span>
 </{% if include.card %}article{% else %}li{% endif %}>
