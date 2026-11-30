@@ -211,8 +211,8 @@ h3.major { margin-top: 1.6em; }
 #hero,
 #page > #wrapper > header {
 	background:
-		linear-gradient(90deg, rgba(20, 23, 42, 0.97) 35%, rgba(20, 23, 42, 0.55) 70%, rgba(20, 23, 42, 0.25)),
-		url("../../images/banner_sun.jpg") right 20% center / cover no-repeat;
+		linear-gradient(90deg, rgba(20, 23, 42, 0.97) 30%, rgba(20, 23, 42, 0.6) 52%, rgba(20, 23, 42, 0.1) 74%),
+		url("../../images/hero_flare.jpg") center / cover no-repeat;
 	background-color: var(--bg);
 }
 
@@ -263,7 +263,7 @@ h3.major { margin-top: 1.6em; }
 	#hero, #page > #wrapper > header {
 		background:
 			linear-gradient(rgba(20, 23, 42, 0.82), rgba(20, 23, 42, 0.82)),
-			url("../../images/banner_sun.jpg") center / cover no-repeat;
+			url("../../images/hero_flare.jpg") 72% center / cover no-repeat;
 	}
 }
 
