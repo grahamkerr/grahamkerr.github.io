@@ -34,10 +34,10 @@
 #     - label: ORCID
 #       url: https://orcid.org/0000-0000-0000-0000
 #
-# - name: Alex Smith
-#   group: phd
-#   title: PhD student (2026–)
-#   research: Chromospheric spectroscopy with DKIST
+- name: Eilidh Bush
+  group: phd
+  title: PhD student (Oct 2026–)
+  research: The role of the Pre-flare Atmosphere in creating fine-scale structure in solar flares
 #
 # - name: Dr Former Member
 #   group: alumni

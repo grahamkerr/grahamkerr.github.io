@@ -8,7 +8,8 @@
     the properties of ribbons, particularly the fine-structure within them, with IRIS and Solar
     Orbiter, and comparing them against models, we
     work out <em>how</em> flare energy arrives there (accelerated particles, thermal conduction, or
-    waves) and how that changes from place to place within a single flare.
+    waves) and how that changes from place to place within a single flare. We want to understand 
+    <em>how, when, and why</em> different energy mechanisms dominate in different locations.
   papers:
     - label: Nature Astronomy (2026)
       url: https://doi.org/10.1038/s41550-025-02747-9
@@ -31,10 +32,12 @@
 - title: Radiation hydrodynamic flare models
   image: images/source.gif
   summary: >-
-    We build and use field-aligned radiation hydrodynamic models (such as RADYN and FP) that follow
-    how the atmosphere responds when flare energy is dumped into it, including non-thermal particle
-    transport, suppressed conduction, and non-equilibrium radiation. We are now bridging these
-    models from MHD to kinetic scales.
+    We use and develop field-aligned radiation hydrodynamic models (e.g. RADYN+FP) that follow
+    how the atmosphere responds when flare energy is deposited. This includes exploring non-thermal 
+    particle transport (electrons and protons), direct heating from reconnection, and MHD waves. 
+    Crucially, we want to include the feedback of the radiation at every step. We are thinking carefully
+    about how to make model improvements, account for multi-D RT effects, and to include effects 
+    missing from the 1D limitation.
   papers:
     - label: MHD-to-kinetic framework (2026)
       url: https://scixplorer.org/abs/2026ApJ..1011..138A/abstract
@@ -58,14 +61,14 @@
     - label: Lyman lines &amp; protons (2023)
       url: https://scixplorer.org/abs/2023ApJ...945..118K/abstract
 
-- title: Stellar flares &amp; the Sun–star connection
-  image: images/sun_031610.jpg
-  summary: >-
-    Other stars flare too, often far more powerfully than the Sun, with consequences for the
-    habitability of their planets. We apply solar flare models to stellar flares, and contribute
-    to mission concepts that would observe them.
-  papers:
-    - label: Stellar late-phase flares (2023)
-      url: https://scixplorer.org/abs/2023arXiv231019316Y/abstract
-    - label: ESCAPE mission (2026)
-      url: https://scixplorer.org/abs/2026arXiv260800683Y/abstract
+# - title: Stellar flares &amp; the Sun–star connection
+#   image: images/sun_031610.jpg
+#   summary: >-
+#     Other stars flare too, often far more powerfully than the Sun, with consequences for the
+#     habitability of their planets. We apply solar flare models to stellar flares, and contribute
+#     to mission concepts that would observe them.
+#   papers:
+#     - label: Stellar late-phase flares (2023)
+#       url: https://scixplorer.org/abs/2023arXiv231019316Y/abstract
+#     - label: ESCAPE mission (2026)
+#       url: https://scixplorer.org/abs/2026arXiv260800683Y/abstract
