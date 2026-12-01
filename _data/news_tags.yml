@@ -26,3 +26,9 @@
 - id: funding
   label: Funding
   color: "#6ec6ff"
+- id: collaborations
+  label: Collaborations
+  color: "#7ee08a"
+- id: workshops
+  label: Workshops
+  color: "#ffa37a"

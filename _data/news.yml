@@ -7,13 +7,26 @@
 # ---------------------------------------------------------------------------
 
 # To add: 
-# Co-I STIX; 
-# - Invited talk for IAU EC Discourse (May 2026)
-# - Invited seminar at UCL/MSSL (June 2026)
-# - Invited talk at EAS (July 2026)
-# - Invited talk at Hinode (Aug 2026)
-# - Invited seminar at JHI (Dec 2026)
 # DKIST Flare WG
+
+# - date: Dec 2026
+#   text: >-
+#     Graham delivered a seminar at the University of Lancashire's Jeremiah Horrocks Institute, on the topic of what we 
+#     have learned about flare energetics from Solar Orbiter. 
+#   tags: [talks]
+
+# - date: Dec 2026
+#   text: >-
+#     Eildh presented her first talk at a conference, speaking at the SUPA-Cormack meeting in Dundee. She presented her 
+#     research into moss cooling times. Congrats Eilidh! 
+#   tags: [group,talks]
+
+- date: Nov 2026
+  text: >-
+    The inaugural NESSEE (<em>Network for Exploration and Study of Solar Energetic Events</em>) meeting was hosted by 
+    Graham at the University of Glasgow. This group brings together the cohort first year PhD student working on solar 
+    flares / flare adjacent science from around Scotland and Ireland. 
+  tags: [workshop, collaborations]
 
 - date: Nov 2026
   text: >-
@@ -30,6 +43,12 @@
     model of a solar flare, linking together several numerical models to cross the many scales required.
   link: https://doi.org/10.3847/1538-4357/aeb000
   tags: [papers]
+
+- date: Oct 2026
+  text: >-
+    Eilidh Bush started her PhD studies, working on the influence of the pre-flare atmosphere on creating 
+    fine-scale structure within solar flares. She is supervised by Graham as part of his RS/URF project. Welcome Eilidh! 
+  tags: [group]
 
 - date: Oct 2026
   text: Graham joins the UK Solar Physics Council (<a href="https://uksolphys.org/">link</a>)
@@ -53,6 +72,36 @@
     and will provide extreme-UV observations of stellar flares and coronal mass ejections (CMEs), a key missing capability. 
     Go ESCAPE!
   link: https://arxiv.org/pdf/2608.00683
+  tags: [missions]
+
+- date: August 2026
+  text: >-
+    Graham was invited to present at the <em>Hinode</em> science meeting in Nagoya, Japan. He spoke about how observations 
+    from Solar-C would shed light on flare energy transport.
+  tags: [talks]
+
+- date: July 2026
+  text: >-
+    Graham was invited to discuss Solar Flares in the European Space Telescope era, a prospective look at how observations 
+    from the planned EST would enable discovery in flare science. This was a special session at the European Astronomical 
+    Society meeting, held in Lausanne, Switzerland.
+  tags: [talks]
+
+- date: June 2026
+  text: >-
+    Graham delivered a seminar at UCL's Mullard Space Science Laboratory, and collaborated with colleagues studying EUI
+    flare observations.
+  tags: [talks, collaborations]
+
+- date: May 2026
+  text: >-
+    Graham was invited to present at the IAU Early Career Discourse series, where he spoke about Solar Orbiter's Major 
+    Flare Campaigns.
+  tags: [talks]
+
+- date: March 2026
+  text: >-
+    Graham made a Co-I of the STIX instrument on-board Solar Orbiter.
   tags: [missions]
 
 - date: Jan 2026
