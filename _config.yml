@@ -1,7 +1,7 @@
 # Site settings
 title: Graham S. Kerr
 tagline: Solar Flare Physics
-description: Solar physicist and Royal Society University Research Fellow at the University of Glasgow, studying how solar and stellar flares transport energy.
+description: Solar physicist and Royal Society University Research Fellow at the University of Glasgow, studying solar flares and energetic processes.
 author: Graham S. Kerr
 lang: en_GB
 url: "https://grahamkerr.github.io"
@@ -12,8 +12,8 @@ contact:
   address:
     - School of Physics and Astronomy
     - University of Glasgow
-    - Rm 614 Kelvin Building
-    - Glasgow, G12 7QQ
+    - Rm 620 Kelvin Building
+    - Glasgow, G12 8QQ
     - UK
   email_display: graham.kerr.2-at-glasgow.ac.uk
   # Used to build the "Email me" buttons (assembled by JavaScript so the address
