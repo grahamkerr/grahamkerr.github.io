@@ -34,12 +34,30 @@
 #     - label: ORCID
 #       url: https://orcid.org/0000-0000-0000-0000
 #
+
+######################
+##### PHD
+######################
 - name: Eilidh Bush
   group: phd
   title: PhD student (Oct 2026–)
   research: The role of the Pre-flare Atmosphere in creating fine-scale structure in solar flares
-#
-# - name: Dr Former Member
-#   group: alumni
-#   title: PhD 2026–2030
-#   now: Postdoc at Somewhere University
+  links:
+    - label: UoG Astronomy & Astrophysics Website
+      url: https://www.astro.gla.ac.uk/people/eilidh 
+
+######################
+##### Undegrad
+######################
+- name: Bryn Pardoe-Matthews
+  group: undergrad
+  title: MSci project student (Oct 2026 - )
+  research: Investigating flow-reversal temperatures in solar flare models
+
+######################
+##### Former
+###################### 
+- name: Gavin Wright
+  group: alumni
+  title: REU student & B.S. senior thesis, Union College (June 2025 - June 2026)
+  now: PhD Student in solar physics at Montana State University  
