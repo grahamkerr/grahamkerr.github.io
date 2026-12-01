@@ -5,13 +5,21 @@
 #   link: optional "read more" URL
 # ---------------------------------------------------------------------------
 
-- date: Oct 2026
-  text: Graham joins the UK Solar Physics Council.
-
-- date: 2026
+- date: Nov 2026
   text: >-
-    Paper in <em>Nature Astronomy</em>: <strong>Spatial variation of energy transport
-    mechanisms within solar flare ribbons</strong>.
+    Graham co-authored a paper appearing in <em>The Astrophysical Journal</em>: <strong>A New Framework for Modeling 
+    Solar Flares from Magnetohydrodynamic to Kinetic Processes</strong>. Led by Dr. Joel Allred, we produced an end-to-end 
+    model of a solar flare, linking together several numerical models to cross the many scales required.
+  link: 
+
+- date: Oct 2026
+  text: Graham joins the UK Solar Physics Council (<a href="https://uksolphys.org/">link</a>)
+
+- date: Jan 2026
+  text: >-
+    Graham authored a paper appearing in <em>Nature Astronomy</em>: <strong>Spatial variation of energy transport
+    mechanisms within solar flare ribbons</strong>. We showed that different energy transport mechanisms vary in 
+    different parts of flare ribbons
   link: https://doi.org/10.1038/s41550-025-02747-9
 
 - date: Jan 2026
@@ -22,3 +30,4 @@
 
 - date: Dec 2025
   text: Graham joins the Space Frontiers 2035 Heliophysics Thematic Panel (UKSA/STFC).
+  link: https://www.gov.uk/government/publications/uk-space-frontiers-2035-astro-planetary-and-helio

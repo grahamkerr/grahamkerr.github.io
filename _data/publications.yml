@@ -12,14 +12,21 @@
 #   links:   any number of {label, url} pairs, shown as [label]
 # ---------------------------------------------------------------------------
 
-- title: Identification of Chromospheric Dynamical Signatures in the 2022 December 27 Solar Flare with DKIST
+- title: Spectroscopic heterogeneity and multiscale ribbon fine structure during a solar flare observed by DKIST
+  authors: Tamburri, C.A., Kazachenko, M.D., French, R.J., Kowalski, A.F., Riley, S., **Kerr, G.S.**, Yadav, R., Corchado-Albelo, M., and Qiu, J.
+  year: 2026
+  venue: The Astrophysical Journal, In Press
+  links:
+  - label: arxiv
+    url: https://arxiv.org/abs/2611.38229
+- title: 'Identification of Chromospheric Dynamical Signatures in the 2022 December 27 Solar Flare with DKIST'
   authors: Riley, S., Qiu, J., **Kerr, G.S.**, Cauzzi, G. and Longcope, D.
   year: 2026
   venue: The Astrophysical Journal, In Press
   links:
   - label: SciX
     url: https://scixplorer.org/abs/2026arXiv261113147R/abstract
-- title: A New Framework for Modelling Solar Flares from MHD to Kinetic Scales
+- title: 'A New Framework for Modelling Solar Flares from MHD to Kinetic Scales'
   authors: Allred, J.C., **Kerr, G.S.**, Guidoni, S.E., et al
   year: 2026
   venue: The Astrophysical Journal, 1011(1), 138
