@@ -14,7 +14,14 @@ title: News
 
 						<section class="wrapper">
 							<div class="inner">
+								<div class="news-filters" role="group" aria-label="Filter news by topic">
+									<button type="button" class="news-filter active" data-filter="all">All</button>
+{%- for t in site.data.news_tags %}
+									<button type="button" class="news-filter" data-filter="{{ t.id }}" style="--c: {{ t.color }}">{{ t.label }}</button>
+{%- endfor %}
+								</div>
 								{% include news-list.html %}
+								<p class="news-empty" hidden>No news with this tag yet.</p>
 							</div>
 						</section>
 					</section>

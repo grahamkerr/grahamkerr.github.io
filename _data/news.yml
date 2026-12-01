@@ -3,17 +3,55 @@
 #   date: shown as written (e.g. "Oct 2026")
 #   text: HTML is allowed, e.g. <a href="...">link</a> or <em>Journal</em>
 #   link: optional "read more" URL
+#   tags: optional list, e.g. [papers] or [papers, missions]; see _data/news_tags.yml
 # ---------------------------------------------------------------------------
+
+# To add: 
+# Co-I STIX; 
+# - Invited talk for IAU EC Discourse (May 2026)
+# - Invited seminar at UCL/MSSL (June 2026)
+# - Invited talk at EAS (July 2026)
+# - Invited talk at Hinode (Aug 2026)
+# - Invited seminar at JHI (Dec 2026)
+# DKIST Flare WG
+
+- date: Nov 2026
+  text: >-
+    SPARK makes it through to Phase-0! The European Space Agency (ESA) selected the (<a href="https://solareid.github.io/SPARK/"><strong>SPARK</strong></a>) Mission 
+    Concept to proceed to the next stage of their M8 solicitation. Over the coming year we will work to hone the concept, 
+    and determine the technoligical requirements needed to answer our science questions. Go SPARK!
+  link: https://www.esa.int/articles/about-us/directorates/science/seven-spacecraft-observatory-to-study-plasma-universe
+  tags: [missions]
 
 - date: Nov 2026
   text: >-
     Graham co-authored a paper appearing in <em>The Astrophysical Journal</em>: <strong>A New Framework for Modeling 
     Solar Flares from Magnetohydrodynamic to Kinetic Processes</strong>. Led by Dr. Joel Allred, we produced an end-to-end 
     model of a solar flare, linking together several numerical models to cross the many scales required.
-  link: 
+  link: 10.3847/1538-4357/aeb000
+  tags: [papers]
 
 - date: Oct 2026
   text: Graham joins the UK Solar Physics Council (<a href="https://uksolphys.org/">link</a>)
+  tags: [committees]
+
+- date: Sept 2026
+  text: Graham took part in the <em>St. Andrew's and St. Bride's Career Fayre</em>, chatting with high-school students
+  about pathways to becoming a scientist. 
+  tags: [outreach]
+
+- date: Sept 2026
+  text: Graham enjoyed an evening with the <em>Airdrie Astronomical Association</em>, hearing about the group's interests 
+  and delivering a presentation.
+  tags: [outreach]
+
+- date: Sept 2026
+  text: >-
+    The ESCAPE mission proposal was submitted to NASA. ESCAPE hopes to be NASA Astrophysics' next Small Explorer (SMEX), 
+    and will provide extreme-UV observations of stellar flares and coronal mass ejections (CMEs), a key missing capability. 
+    Go ESCAPE!
+  link: https://arxiv.org/pdf/2608.00683
+  tags: [missions]
 
 - date: Jan 2026
   text: >-
@@ -21,13 +59,16 @@
     mechanisms within solar flare ribbons</strong>. We showed that different energy transport mechanisms vary in 
     different parts of flare ribbons
   link: https://doi.org/10.1038/s41550-025-02747-9
+  tags: [papers]
 
 - date: Jan 2026
   text: >-
     Graham starts a Royal Society University Research Fellowship at the University
     of Glasgow — <em>New-Generation Solar Flare Models: a full accounting of energy
     transport in solar and stellar flares</em> (2026–2033).
+  tags: [group, funding]
 
 - date: Dec 2025
   text: Graham joins the Space Frontiers 2035 Heliophysics Thematic Panel (UKSA/STFC).
   link: https://www.gov.uk/government/publications/uk-space-frontiers-2035-astro-planetary-and-helio
+  tags: [committees]

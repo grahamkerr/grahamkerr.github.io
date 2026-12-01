@@ -55,3 +55,26 @@ document.querySelectorAll('[data-expand]').forEach(function (a) {
 		});
 	});
 })();
+
+// News page: filter buttons. Buttons for tags no item uses are hidden.
+(function () {
+	var buttons = document.querySelectorAll('.news-filter');
+	if (!buttons.length) return;
+	var items = document.querySelectorAll('.news-list li');
+	var empty = document.querySelector('.news-empty');
+	function has(li, tag) { return (' ' + li.getAttribute('data-tags') + ' ').indexOf(' ' + tag + ' ') !== -1; }
+	buttons.forEach(function (b) {
+		var tag = b.getAttribute('data-filter');
+		if (tag !== 'all' && !Array.prototype.some.call(items, function (li) { return has(li, tag); })) b.hidden = true;
+		b.addEventListener('click', function () {
+			buttons.forEach(function (x) { x.classList.toggle('active', x === b); });
+			var n = 0;
+			items.forEach(function (li) {
+				var show = tag === 'all' || has(li, tag);
+				li.style.display = show ? '' : 'none';
+				if (show) n++;
+			});
+			if (empty) empty.hidden = n > 0;
+		});
+	});
+})();
