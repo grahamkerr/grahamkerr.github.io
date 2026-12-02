@@ -49,15 +49,15 @@
 ######################
 ##### Undegrad
 ######################
-- name: Bryn Pardoe-Matthews
-  group: undergrad
-  title: MSci project student (Oct 2026 - )
-  research: Investigating flow-reversal temperatures in solar flare models
+# - name: Bryn Pardoe-Matthews
+#   group: undergrad
+#   title: MSci project student (Oct 2026 - )
+#   research: Investigating flow-reversal temperatures in solar flare models
 
 ######################
 ##### Former
 ###################### 
-- name: Gavin Wright
-  group: alumni
-  title: REU student & B.S. senior thesis, Union College (June 2025 - June 2026)
-  now: PhD Student in solar physics at Montana State University  
+# - name: Gavin Wright
+#   group: alumni
+#   title: REU student & B.S. senior thesis, Union College (June 2025 - June 2026)
+#   now: PhD Student in solar physics at Montana State University  

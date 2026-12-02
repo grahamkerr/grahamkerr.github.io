@@ -12,6 +12,8 @@
   url: publications.html
 - title: Presentations
   url: presentations.html
+- title: NESSEE
+  url: nessee/          # the NESSEE workshop site (separate repository: grahamkerr/nessee)
 - title: Join us
   url: join.html
   cta: true
