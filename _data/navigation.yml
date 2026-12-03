@@ -13,7 +13,7 @@
 - title: Presentations
   url: presentations.html
 - title: NESSEE
-  url: nessee/          # the NESSEE workshop site (separate repository: grahamkerr/nessee)
+  url: https://nessee-sun.github.io/    # the NESSEE workshop site (GitHub organisation nessee-sun)
 - title: Join us
   url: join.html
   cta: true

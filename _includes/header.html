@@ -4,7 +4,7 @@
 						<nav id="nav" aria-label="Main">
 							<ul class="nav-links">
 {%- for item in site.data.navigation %}{% unless item.url == "index.html" %}
-								<li><a href="{{ item.url | prepend: '/' | relative_url }}" class="{% if page.path == item.url %}active{% endif %}{% if item.cta %} cta{% endif %}">{{ item.title }}</a></li>
+								<li><a href="{% if item.url contains '://' %}{{ item.url }}{% else %}{{ item.url | prepend: '/' | relative_url }}{% endif %}" class="{% if page.path == item.url %}active{% endif %}{% if item.cta %} cta{% endif %}">{{ item.title }}</a></li>
 {%- endunless %}{% endfor %}
 							</ul>
 						</nav>

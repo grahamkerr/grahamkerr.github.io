@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+{%- comment -%}
+  Forwarding page: sends visitors to `redirect_to` (keeping any #part of the address).
+  Used for the old NESSEE addresses (grahamkerr.github.io/nessee/...), now at nessee-sun.github.io.
+{%- endcomment %}
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<title>Moved: {{ page.redirect_to }}</title>
+	<meta name="robots" content="noindex" />
+	<link rel="canonical" href="{{ page.redirect_to }}" />
+	<meta http-equiv="refresh" content="0; url={{ page.redirect_to }}" />
+	<script>location.replace({{ page.redirect_to | jsonify }} + location.hash);</script>
+</head>
+<body>
+	<p>NESSEE has moved to <a href="{{ page.redirect_to }}">{{ page.redirect_to }}</a>.</p>
+</body>
+</html>
