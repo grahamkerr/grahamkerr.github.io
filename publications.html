@@ -28,7 +28,7 @@ title: Publications
 
 								<div class="year-groups" id="peer-reviewed">
 {%- for g in by_year %}
-									<details class="year-group"{% if forloop.first %} open{% endif %}>
+									<details class="year-group">
 										<summary>{{ g.name }} <span class="count">{{ g.size }} {% if g.size == 1 %}paper{% else %}papers{% endif %}</span></summary>
 										<ul class="pub-list">
 {%- for pub in g.items %}

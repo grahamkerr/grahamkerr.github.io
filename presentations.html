@@ -25,7 +25,7 @@ title: Presentations
 								</div>
 								<div class="year-groups">
 {%- for g in by_year %}
-									<details class="year-group"{% if forloop.first %} open{% endif %}>
+									<details class="year-group">
 										<summary>{{ g.name }} <span class="count">{{ g.size }} {% if g.size == 1 %}talk{% else %}talks{% endif %}</span></summary>
 										<ul class="pub-list">
 {%- for talk in g.items %}
